@@ -1,0 +1,42 @@
+{
+  "id": "anova-household-income",
+  "type": "academic",
+  "title": {
+    "fr": "Déterminants du revenu du foyer : analyse de la variance à trois facteurs",
+    "en": "Determinants of household income: three-way analysis of variance"
+  },
+  "summary": {
+    "fr": "La catégorie de véhicule est le facteur le plus lié au revenu, et son effet varie avec l'ancienneté dans l'emploi.",
+    "en": "Vehicle category is the factor most associated with income, and its effect varies with job tenure."
+  },
+  "description": {
+    "fr": [
+      "Cette étude applique l'analyse de la variance à trois facteurs au revenu de 6 400 foyers. Le logarithme du revenu est expliqué par la catégorie de véhicule, l'ancienneté dans l'emploi et la satisfaction au travail. L'analyse comprend l'étude des interactions, les comparaisons multiples de Tukey et l'examen des résidus.",
+      "Le modèle explique 80,9 % de la variance. L'effet de la catégorie de véhicule est le plus important (êta carré partiel de 0,574). Son interaction avec l'ancienneté est la seule significative. La satisfaction au travail n'a plus d'effet propre une fois la catégorie de véhicule prise en compte."
+    ],
+    "en": [
+      "This study applies three-way analysis of variance to the income of 6,400 households. The logarithm of income is explained by vehicle category, job tenure and job satisfaction. The analysis covers the interactions, Tukey's multiple comparisons and the residuals.",
+      "The model explains 80.9% of the variance. The effect of vehicle category is the largest (partial eta squared of 0.574). Its interaction with job tenure is the only significant one. Job satisfaction no longer has an effect of its own once vehicle category is taken into account."
+    ]
+  },
+  "methods": ["Three-way ANOVA", "Tukey test"],
+  "tools": ["R", "LaTeX"],
+  "date": "2026",
+  "authors": ["YOUMBI BILLONG Joël"],
+  "role": {
+    "fr": "Travail académique.",
+    "en": "Academic project."
+  },
+  "languages": {
+    "report": ["fr"],
+    "app": []
+  },
+  "links": {
+    "repo": "https://github.com/youms77/anova-household-income",
+    "demo": null,
+    "report_fr": "https://github.com/youms77/anova-household-income/blob/main/Rapport_final_FR.pdf",
+    "report_en": null
+  },
+  "cover": null,
+  "status": "finished"
+}
